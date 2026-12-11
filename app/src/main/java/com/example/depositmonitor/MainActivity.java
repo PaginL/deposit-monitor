@@ -77,7 +77,9 @@ public class MainActivity extends Activity {
         String enabled = Settings.Secure.getString(
                 context.getContentResolver(), Settings.Secure.ENABLED_ACCESSIBILITY_SERVICES);
         if (TextUtils.isEmpty(enabled)) return false;
-        return enabled.contains(context.getPackageName() + "/.MonitorService");
+        String shortName = context.getPackageName() + "/.MonitorService";
+        String fullName = context.getPackageName() + "/" + MonitorService.class.getName();
+        return enabled.contains(shortName) || enabled.contains(fullName);
     }
 
     private static double parseDouble(String s, double def) {
