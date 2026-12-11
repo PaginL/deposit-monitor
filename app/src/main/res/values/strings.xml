@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">存单监控</string>
+    <string name="accessibility_desc">用于读取大额存单列表的年化利率并在高息时推送提醒。不会收集其他信息。</string>
+</resources>

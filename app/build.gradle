@@ -1,0 +1,25 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.example.depositmonitor'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'com.example.depositmonitor'
+        minSdk 24
+        targetSdk 34
+        versionCode 1
+        versionName '1.0'
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+// 无第三方依赖，全部使用安卓原生 API，编译成功率最高
+dependencies {
+}
